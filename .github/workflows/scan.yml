@@ -2,7 +2,7 @@ name: Skaner Planow Lekcji
 
 on:
   schedule:
-    - cron: '0 13 * * 5'
+    - cron: '0 11 * * *'
   workflow_dispatch:
   repository_dispatch:
     types: [trigger-scanner] # To pozwala uruchomić skaner przez zewnętrzne API
